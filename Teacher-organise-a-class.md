@@ -1,4 +1,4 @@
-* **Scenario: Teacher create a class**
+* **Scenario: Teacher creates a class**
     - As a teacher
     - I want to create a new class
     - Because I want to do a class
@@ -10,7 +10,7 @@
     - Then I am redirected on the class_show
     - And I see "The class was successfully created" notice.
 
-* **Scenario: Teacher edit a class**
+* **Scenario: Teacher edits a class**
     - As a teacher
     - I want to edit a class
     - Because I have to edit the infos
@@ -22,7 +22,7 @@
     - Then I am redirected on the class_show
     - And I see "The class was successfully edited" notice.
 
-* **Scenario: Teacher delete a class**
+* **Scenario: Teacher deletes a class**
     - As a teacher
     - I want to delete a class
     - Because the class is finished
