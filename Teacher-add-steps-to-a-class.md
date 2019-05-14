@@ -4,7 +4,7 @@
     - Because I want to split the class in chapters
     - Given I am creating a class
     - When I give a title and a description and I click on "Create the class"
-    - Then I am redirected to "/class/1/steps/new"
+    - Then I am redirected to "/class/1/steps/new" (or only one form)
     - And I see a form with a text_field
     - When I enter a step name
     - And I click on "add this step"
@@ -25,7 +25,7 @@
     - And I click on "Add this step"
     - Then I see "The step was successfully created" notice.
 
-* **Scenario: Teacher edit a step**
+* **Scenario: Teacher edit a step** (from show#class and new#class)
     - As a teacher
     - I want to edit a step
     - Because I may have entered the wrong title
@@ -37,7 +37,7 @@
     - When I click on "Confirm"
     - Then I see "The step was successfully edited" notice.
 
-* **Scenario: Teacher delete a step**
+* **Scenario: Teacher delete a step** (from show#class and new#class)
     - As a teacher
     - I want to delete a step
     - Because I may want to delete it
