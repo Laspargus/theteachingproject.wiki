@@ -1,4 +1,4 @@
-Scenario: Vote for a question
+**Scenario: Vote for a question**
 
 As a student 
 Given I am on a show#class
@@ -9,7 +9,7 @@ Then the icon is toggled
 And my vote is counted
 
 
-Scenario: Unvote for a question
+**Scenario: Unvote for a question**
 
 As a student
 Given I have voted for a question
