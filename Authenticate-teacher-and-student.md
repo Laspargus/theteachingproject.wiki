@@ -110,7 +110,7 @@ Feature: Sign up, Sign in, Sign out
 
  * **Scenario: User did not Sign up** 
  
-  - As a visitor  
-  - I cannot Log in  
+   - As a visitor  
+   - I cannot Log in  
   - Because I did not Sign up  
   - I want to be redirected to the Sign up page  
