@@ -13,7 +13,7 @@
     - When I click on "Confirm"
     - Then I am redirected to the show#class
 
-* **Scenario: Teacher add a step when the class is already created** *
+* **Scenario: Teacher add a step when the class is already created**
     - As a teacher
     - I want to add a step after creating my class
     - Because I may want to add new steps
@@ -25,7 +25,7 @@
     - And I click on "Add this step"
     - Then I see "The step was successfully created" notice.
 
-* **Scenario: Teacher edit a step** *
+* **Scenario: Teacher edit a step**
     - As a teacher
     - I want to edit a step
     - Because I may have entered the wrong title
@@ -37,7 +37,7 @@
     - When I click on "Confirm"
     - Then I see "The step was successfully edited" notice.
 
-* **Scenario: Teacher delete a step** *
+* **Scenario: Teacher delete a step**
     - As a teacher
     - I want to delete a step
     - Because I may want to delete it
