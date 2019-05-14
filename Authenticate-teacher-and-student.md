@@ -72,7 +72,7 @@ Scenario: Wrong password confirmation
 * And I fill in "Password (required)" with "password"
 * ...
 
-  **Scenario: User/Admin Login**  
+ * **Scenario: User/Admin Login**  
     As a User/Administrator   
     I want to log in  
     Because I want to access the dashboard  
@@ -84,7 +84,7 @@ Scenario: Wrong password confirmation
     And I see "You are now logged in." notice  
     And I now have acces to the "Log out" button  
 
-  **Scenario: User/Admin Forgot password**  
+* **Scenario: User/Admin Forgot password**  
     As a registered user/admin  
     I want to log in  
     Because I want to access content  
@@ -95,7 +95,7 @@ Scenario: Wrong password confirmation
     And click on "Yes I have forgotten my password"  
     Then I should receive an email with a link to reset my password  
 
-  **Scenario: User/Admin Logout**  
+* **Scenario: User/Admin Logout**  
     As a logged in User/Administrator  
     I do not have acces to the "Log in" button  
     And I want to log out  
@@ -104,7 +104,7 @@ Scenario: Wrong password confirmation
     And I see "You are now logged out." notice  
     Then i'm redirected to the items index as a random visitor  
 
-  **Scenario: User did not Sign up**  
+ * **Scenario: User did not Sign up**  
     As a visitor  
     I cannot Log in  
     Because I did not Sign up  
