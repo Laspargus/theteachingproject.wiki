@@ -7,4 +7,4 @@
     - Given I enter my command starting with "/h" (heroku) from a dedicated channel 
     - Then I can connect CI and other pipeline events to the channel
     - So I add a route between my pipeline and my channel using "/h route"
-    - And I receive a notification for any changes
+    - Then I receive a notification for any changes
