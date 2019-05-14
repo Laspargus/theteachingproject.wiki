@@ -31,7 +31,7 @@ Feature: Sign up, Sign in, Sign out
   - Then I should be on the index page
   - And I should see "Welcome to thebikerproject" (or not)
 
-* **Scenario: Wrong email*
+* **Scenario: Wrong email**
  ...
   - And I fill in "Email (required)" with Wrong email
   - And I fill in "Password (required)" with "password"
