@@ -6,5 +6,5 @@
     - Given I am on show#class
     - When I click on the bottom right button
     - Then I see a toggled list of students that are online and offline
-    - When i click back on the same button
+    - When I click back on the same button
     - Then the list is toggled down
