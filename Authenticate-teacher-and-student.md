@@ -4,7 +4,8 @@ Feature: Sign up, Sign in, Sign out
   As a user(visitor),
   I want to be able to register
   
-Scenario: Sign up from any page
+* **Scenario: Sign up from any page**
+
 * Given I am not currently logged in
 * Wherever I am
 * Then I should see "Sign Up" (button in the navbar)
