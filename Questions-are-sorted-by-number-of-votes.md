@@ -1,4 +1,4 @@
-***Scenario: Teacher wants answer questions**
+* **Scenario: Teacher wants to answer questions**
 
 - As a teacher
 - I want to see which questions are popular
