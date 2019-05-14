@@ -1,4 +1,4 @@
-* **Scenario: Teacher create a class**
+* **Scenario: Teacher creates a class**
     - As a teacher
     - I want to invite students to a class
     - Because I want to choose my future attendees
@@ -11,7 +11,7 @@
     - And I can click on "Quit" when i am done
     - Then the form disappear.
 
-* **Scenario: Student receive email**
+* **Scenario: Student receives email**
     - As a student
     - I want to be informed that i have been added to a class
     - Because I can't guess it
