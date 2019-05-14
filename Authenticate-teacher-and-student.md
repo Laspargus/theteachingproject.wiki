@@ -75,11 +75,11 @@ Feature: Sign up, Sign in, Sign out
 
  * **Scenario: User/Admin Login**  
 
-  - As a User/Administrator   
-  - I want to log in  
-  - Because I want to access the dashboard  
-  - Given I know my username/password  
-  - When I go on sign-in page  
+   - As a User/Administrator   
+   - I want to log in  
+   - Because I want to access the dashboard  
+   - Given I know my username/password  
+   - When I go on sign-in page  
   - And enter my email and password  
   - And click on "Login"  
   - Then I'm logged in  
