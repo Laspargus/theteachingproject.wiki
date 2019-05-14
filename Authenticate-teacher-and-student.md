@@ -72,6 +72,7 @@ Feature: Sign up, Sign in, Sign out
   - And I fill in "Password (required)" with "password"
  ...
 
+
  * **Scenario: User/Admin Login**  
 
   - As a User/Administrator   
