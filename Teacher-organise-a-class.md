@@ -1,5 +1,4 @@
 * **Scenario: Teacher create a class**
-
 - As a teacher
 - I want to create a new class
 - Because I want to do a class
