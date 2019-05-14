@@ -1,4 +1,4 @@
-* **Scenario: Teacher can invite people on the platform **
+* ** Scenario: Teacher can invite people on the platform **
     - As a teacher
     - I want invite people to the platform
     - Because I want have new students
