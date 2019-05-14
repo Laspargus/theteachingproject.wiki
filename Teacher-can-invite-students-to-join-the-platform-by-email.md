@@ -5,6 +5,6 @@
     - Because I want have new students
     - Given I am on my dashboard
     - When I click on "Invite new students"
-    - Then I see form with an email field and a text field
+    - Then I see form with an email field
     - When I click on "Send email"
-    - Then the an email is send with the text i've just written
+    - Then the email is send to the email is send
