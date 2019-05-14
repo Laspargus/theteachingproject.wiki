@@ -31,46 +31,46 @@ Feature: Sign up, Sign in, Sign out
   - Then I should be on the index page
   - And I should see "Welcome to thebikerproject" (or not)
 
-Scenario: Wrong email
-* ...
-* And I fill in "Email (required)" with Wrong email
-* And I fill in "Password (required)" with "password"
-* And I fill in "Password confirmation (required)" with "password"
-* And I press "Register"
-* Then I should be render on the same page with password and confirmation password fields empty
-* And I should see a message error "email not valid"
-* And I fill in "Email (required)" with "mickey@monkees.com"
-* ...
+* **Scenario: Wrong email*
+ ...
+  - And I fill in "Email (required)" with Wrong email
+  - And I fill in "Password (required)" with "password"
+  - And I fill in "Password confirmation (required)" with "password"
+  - And I press "Register"
+  - Then I should be render on the same page with password and confirmation password fields empty
+  - And I should see a message error "email not valid"
+  - And I fill in "Email (required)" with "mickey@monkees.com"
+   ...
 
-Scenario: Email already taken
-* ...
-* And I fill in "Email (required)" with Wrong email
-* And I fill in "Password (required)" with "password"
-* And I fill in "Password confirmation (required)" with "password"
-* And I press "Register"
-* Then I should be render on the same page with password and confirmation password fields empty
-* And I should see a message error "email already taken"
-* And I fill in "Email (required)" with "mickey@monkees.com"
-* ...
+* **Scenario: Email already taken**
+...
+  - And I fill in "Email (required)" with Wrong email
+  - And I fill in "Password (required)" with "password"
+  - And I fill in "Password confirmation (required)" with "password"
+  - And I press "Register"
+  - Then I should be render on the same page with password and confirmation password fields empty
+  - And I should see a message error "email already taken"
+  - And I fill in "Email (required)" with "mickey@monkees.com"
+ ...
 
-Scenario: Wrong password (format)
-* ...
-* And I fill in "Password (required)" with wrong password format
-* And I fill in "Password confirmation (required)" with "password"
-* And I press "Register"
-* Then I should be render on the same page with password and confirmation password fields empty
-* And I should see a message error "password must have at least 6 character" or "..."
-* And I fill in "Password (required)" with "password"
-* ...
+* **Scenario: Wrong password (format)**
+ ...
+  - And I fill in "Password (required)" with wrong password format
+  - And I fill in "Password confirmation (required)" with "password"
+  - And I press "Register"
+  - Then I should be render on the same page with password and confirmation password fields empty
+  - And I should see a message error "password must have at least 6 character" or "..."
+  - And I fill in "Password (required)" with "password"
+ ...
 
-Scenario: Wrong password confirmation
-* ...
-* And I fill in "Password confirmation (required)" with Wrong password confirmation
-* And I press "Register"
-* Then I should be render on the same page with password and confirmation password fields empty
-* And I should see a message error "Wrong password confirmation"
-* And I fill in "Password (required)" with "password"
-* ...
+* **Scenario: Wrong password confirmation**
+ ...
+  - And I fill in "Password confirmation (required)" with Wrong password confirmation
+  - And I press "Register"
+  - Then I should be render on the same page with password and confirmation password fields empty
+  - And I should see a message error "Wrong password confirmation"
+  - And I fill in "Password (required)" with "password"
+ ...
 
  * **Scenario: User/Admin Login**  
     As a User/Administrator   
