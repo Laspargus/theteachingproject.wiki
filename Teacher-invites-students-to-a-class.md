@@ -39,7 +39,7 @@
     - Then I have access to the show#class
 
 
-* **Scenario: Student accept the invitation* **
+* **Scenario: Student accept the invitation** *
     - As a student
     - I want to join a class
     - Because I am interested by the subject
