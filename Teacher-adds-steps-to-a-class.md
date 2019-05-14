@@ -1,4 +1,4 @@
-* **Scenario: Teacher add a step when he creates a class**
+* **Scenario: Teacher adds a step when he creates a class**
     - As a teacher
     - I want to add steps to my class
     - Because I want to split the class in chapters
@@ -25,7 +25,7 @@
     - And I click on "Add this step"
     - Then I see "The step was successfully created" notice.
 
-* **Scenario: Teacher edit a step** (from show#class and new#class)
+* **Scenario: Teacher edits a step** (from show#class and new#class)
     - As a teacher
     - I want to edit a step
     - Because I may have entered the wrong title
