@@ -1,4 +1,4 @@
-* **Scenario: Teacher see who is online**
+* **Scenario: Teacher sees who is online**
 
     - As a teacher
     - I want to see which students are online
