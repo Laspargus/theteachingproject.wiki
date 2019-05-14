@@ -1,0 +1,1 @@
+Teacher can also delete the question
