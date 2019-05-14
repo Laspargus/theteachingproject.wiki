@@ -73,6 +73,7 @@ Feature: Sign up, Sign in, Sign out
  ...
 
  * **Scenario: User/Admin Login**  
+
   - As a User/Administrator   
   - I want to log in  
   - Because I want to access the dashboard  
@@ -85,6 +86,7 @@ Feature: Sign up, Sign in, Sign out
   - And I now have acces to the "Log out" button  
 
 * **Scenario: User/Admin Forgot password**  
+
   - As a registered user/admin  
   - I want to log in  
   - Because I want to access content  
