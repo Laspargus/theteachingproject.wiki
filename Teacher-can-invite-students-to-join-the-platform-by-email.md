@@ -7,4 +7,4 @@
     - When I click on "Invite new students"
     - Then I see form with an email field
     - When I click on "Send email"
-    - Then the email is send to the email is send
+    - Then the email is sent to the students
