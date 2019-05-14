@@ -1,7 +1,7 @@
 Feature: Sign up, Sign in, Sign out
 
-  In order to use(buy products) thebikerproject,
-  As a user(visitor),
+  In order to use theteachingproject,
+  As a teacher / student,
   I want to be able to register
   
 * **Scenario: Sign up from any page**
@@ -73,39 +73,41 @@ Feature: Sign up, Sign in, Sign out
  ...
 
  * **Scenario: User/Admin Login**  
-    As a User/Administrator   
-    I want to log in  
-    Because I want to access the dashboard  
-    Given I know my username/password  
-    When I go on sign-in page  
-    And enter my email and password  
-    And click on "Login"  
-    Then I'm logged in  
-    And I see "You are now logged in." notice  
-    And I now have acces to the "Log out" button  
+  - As a User/Administrator   
+  - I want to log in  
+  - Because I want to access the dashboard  
+  - Given I know my username/password  
+  - When I go on sign-in page  
+  - And enter my email and password  
+  - And click on "Login"  
+  - Then I'm logged in  
+  - And I see "You are now logged in." notice  
+  - And I now have acces to the "Log out" button  
 
 * **Scenario: User/Admin Forgot password**  
-    As a registered user/admin  
-    I want to log in  
-    Because I want to access content  
-    Given I forgot my username/password  
-    When I go on sign-in page  
-    And click on "Forgot password"  
-    And enter my email  
-    And click on "Yes I have forgotten my password"  
-    Then I should receive an email with a link to reset my password  
+  - As a registered user/admin  
+  - I want to log in  
+  - Because I want to access content  
+  - Given I forgot my username/password  
+  - When I go on sign-in page  
+  - And click on "Forgot password"  
+  - And enter my email  
+  - And click on "Yes I have forgotten my password"  
+  - Then I should receive an email with a link to reset my password  
 
 * **Scenario: User/Admin Logout**  
-    As a logged in User/Administrator  
-    I do not have acces to the "Log in" button  
-    And I want to log out  
-    Because I want to close my session  
-    Given I click on a "Log out" button on the navbar  
-    And I see "You are now logged out." notice  
-    Then i'm redirected to the items index as a random visitor  
 
- * **Scenario: User did not Sign up**  
-    As a visitor  
-    I cannot Log in  
-    Because I did not Sign up  
-    I want to be redirected to the Sign up page  
+  - As a logged in User/Administrator  
+  - I do not have acces to the "Log in" button  
+  - And I want to log out  
+  - Because I want to close my session  
+  - Given I click on a "Log out" button on the navbar  
+  - And I see "You are now logged out." notice  
+  - Then i'm redirected to the items index as a random visitor  
+
+ * **Scenario: User did not Sign up** 
+ 
+  - As a visitor  
+  - I cannot Log in  
+  - Because I did not Sign up  
+  - I want to be redirected to the Sign up page  
