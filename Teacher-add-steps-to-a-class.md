@@ -25,6 +25,26 @@
     - And I click on "Add this step"
     - Then I see "The step was successfully created" notice.
 
-
 * **Scenario: Teacher edit a step** *
+    - As a teacher
+    - I want to edit a step
+    - Because I may have entered the wrong title
+    - Given I am on show#class
+    - When I click on "Edit"
+    - Then I see the edit view with the steps list
+    - When I click on the "Edit" icon of a step
+    - Then I can edit the title
+    - When I click on "Confirm"
+    - Then I see "The step was successfully edited" notice.
+
 * **Scenario: Teacher delete a step** *
+    - As a teacher
+    - I want to delete a step
+    - Because I may want to delete it
+    - Given I am on show#class
+    - When I click on "Edit"
+    - Then I see the edit view with the steps list
+    - When I click on the "Delete" icon of a step
+    - Then I see a confirmation message "Are you sure"
+    - When I click on "Confirm"
+    - Then I see "The step was successfully deleted" notice.
