@@ -1,4 +1,4 @@
-* **Scenario: Teacher creates a class**
+* **Scenario: Teacher invite students**
     - As a teacher
     - I want to invite students to a class
     - Because I want to choose my future attendees
