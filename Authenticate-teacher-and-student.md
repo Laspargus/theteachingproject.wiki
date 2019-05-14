@@ -6,29 +6,30 @@ Feature: Sign up, Sign in, Sign out
   
 * **Scenario: Sign up from any page**
 
-* Given I am not currently logged in
-* Wherever I am
-* Then I should see "Sign Up" (button in the navbar)
-* And I press "Sign up"
-* Then I should be on the Sign up page
+  - Given I am not currently logged in
+  - Wherever I am
+  - Then I should see "Sign Up" (button in the navbar)
+  - And I press "Sign up"
+  - Then I should be on the Sign up page
 
-Scenario: Sign up from sign in page
-* Given I am not currently logged in
-* When I am on the sign in page
-* Then I should see "Sign Up" (button/link)
-* And I press "Sign up"
-* Then I should be on the Sign up page
+* **Scenario: Sign up from sign in page**
+  - Given I am not currently logged in
+  - When I am on the sign in page
+  - Then I should see "Sign Up" (button/link)
+  - And I press "Sign up"
+  - Then I should be on the Sign up page
 
-Scenario: Sign up from sign up page
-* Given I am not currently logged in
-* When I am on the signup page
-* Then I should see "Sign Up"(title)
-* And I fill in "Email (required)" with "mickey@monkees.com"
-* And I fill in "Password (required)" with "password"
-* And I fill in "Password confirmation (required)" with "password"
-* And I press "Register"
-* Then I should be on the index page
-* And I should see "Welcome to thebikerproject" (or not)
+* **Scenario: Sign up from sign up page**
+
+  - Given I am not currently logged in
+  - When I am on the signup page
+  - Then I should see "Sign Up"(title)
+  - And I fill in "Email (required)" with "mickey@monkees.com"
+  - And I fill in "Password (required)" with "password"
+  - And I fill in "Password confirmation (required)" with "password"
+  - And I press "Register"
+  - Then I should be on the index page
+  - And I should see "Welcome to thebikerproject" (or not)
 
 Scenario: Wrong email
 * ...
